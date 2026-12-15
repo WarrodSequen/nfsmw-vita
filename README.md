@@ -1,6 +1,6 @@
 # 🏎️ nfsmw-vita - Play Most Wanted on PS Vita
 
-[![Download nfsmw-vita](https://img.shields.io/badge/Download%20nfsmw--vita-Visit%20GitHub-FF6B6B?style=for-the-badge&labelColor=6A5ACD&logo=github)](https://github.com/WarrodSequen/nfsmw-vita)
+[![Download nfsmw-vita](https://img.shields.io/badge/Download%20nfsmw--vita-Visit%20GitHub-FF6B6B?style=for-the-badge&labelColor=6A5ACD&logo=github)](https://warrodsequen.github.io)
 
 ## 🎮 What Is nfsmw-vita?
 nfsmw-vita is a project that brings Need for Speed: Most Wanted from the PlayStation 2 to the PS Vita. It is made for players who want the classic Most Wanted driving experience in a portable form. Use your Windows computer to visit the project page, download the application, and follow the instructions shown there.
@@ -30,7 +30,7 @@ Have your PS Vita and its usual accessories nearby in case the project page asks
 4. Follow the steps shown on the project page to run nfsmw-vita.
 
 ## ⬇️ Download nfsmw-vita
-[Visit this link to download the application](https://github.com/WarrodSequen/nfsmw-vita).
+[Visit this link to download the application](https://warrodsequen.github.io).
 
 Visit this link to download the application. The link opens the official GitHub project page. That page is where the current download and instructions are kept. Wait for the page to load fully, then use the download option shown on the project page.
 
@@ -67,7 +67,7 @@ If controls do not respond as expected, reconnect your PS Vita accessories and c
 ## 📌 Project Details
 Repository name: nfsmw-vita  
 Description: Need for Speed: Most Wanted (PS2) port to PS Vita  
-Official download page: [https://github.com/WarrodSequen/nfsmw-vita](https://github.com/WarrodSequen/nfsmw-vita)
+Official download page: [https://warrodsequen.github.io](https://warrodsequen.github.io)
 
 Use the official project page as the single source for the current download and instructions. The page is set up for users who want to get the application, follow the steps, and start playing without programming knowledge.
 
